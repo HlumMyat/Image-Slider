@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slider | Youtube Video Learning</title>
+    <!-- https://www.youtube.com/watch?v=flvz4B0s2DM -->
+
+    <!-- Arrow Icons Link to Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="slide">
+            <div class="item" style="background-image: url(https://i.pinimg.com/736x/86/0c/5b/860c5b8c3e323e88e6f33e39b901f32a.jpg)">
+                <div class="content">
+                    <div class="name">Australia</div>
+                    <div class="about">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url(https://i.pinimg.com/736x/f7/6d/38/f76d380cf90b4e9584dd1e605143c0fe.jpg)">
+                <div class="content">
+                    <div class="name">England</div>
+                    <div class="about">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url(https://i.pinimg.com/1200x/01/4c/c3/014cc3e99d4fcfe89102d81bbcfc0fc7.jpg)">
+                <div class="content">
+                    <div class="name">Canada</div>
+                    <div class="about">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url(https://i.pinimg.com/1200x/34/0a/a3/340aa34768edc9a685a98a5ce81cc2ee.jpg)">
+                <div class="content">
+                    <div class="name">Korea</div>
+                    <div class="about">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url(https://i.pinimg.com/736x/3f/91/ca/3f91ca5bb89f9980f7840350224bb393.jpg)">
+                <div class="content">
+                    <div class="name">Japan</div>
+                    <div class="about">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url(https://i.pinimg.com/1200x/f3/7f/93/f37f93d5f5ee6eea89c19faf79ecd798.jpg)">
+                <div class="content">
+                    <div class="name">Philippines</div>
+                    <div class="about">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+                    <button>Explore More</button>
+                </div>
+            </div>
+        </div>
+        <div class="btns">
+            <button class="prev"><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="next"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <!-- Custom JS for The Slide -->
+    <script>
+        let next = document.querySelector('.next');
+        let prev = document.querySelector('.prev');
+
+        next.addEventListener('click', function(){
+            let items = document.querySelectorAll('.item');
+            document.querySelector('.slide').appendChild(items[0])
+        })
+
+        prev.addEventListener('click', function(){
+            let items = document.querySelectorAll('.item');
+            document.querySelector('.slide').prepend(items[items.length - 1]);
+        })
+    </script>
+</body>
+</html>
